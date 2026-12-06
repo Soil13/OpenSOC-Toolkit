@@ -1,5 +1,12 @@
 # OpenSOC Toolkit
 
+[![Tests](https://github.com/Soil13/OpenSOC-Toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Soil13/OpenSOC-Toolkit/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+[![Release](https://img.shields.io/github/v/release/Soil13/OpenSOC-Toolkit?include_prereleases)](https://github.com/Soil13/OpenSOC-Toolkit/releases)
+![Status](https://img.shields.io/badge/Status-Early%20Development-orange)
+
+
 An early-stage, dependency-free Python toolkit for local defensive security operations and SOC education.
 
 ## What works today
