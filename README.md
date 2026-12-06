@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="OpenSOC Toolkit Logo" width="450">
+</p>
+
 # OpenSOC Toolkit
 
 [![Tests](https://github.com/Soil13/OpenSOC-Toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Soil13/OpenSOC-Toolkit/actions)
